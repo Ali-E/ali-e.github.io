@@ -11,7 +11,7 @@ I am a Computer Science PhD candidate at the University of Illinois Urbana-Champ
 
 More specifically, I am interested in designing methods that increase the robustness of deep learning models to adversarial and non-adversarial noise. I am also interested in topics related to privacy, such as machine unlearning and its verification.
 
-**Update:** *I will be joining the Workspace Abuse, Security, and Privacy team (WASP) at Google to help ensure the continued security of Google Cloud products!* :detective: 
+**Update:** *I have joined the Workspace Abuse, Security, and Privacy team (WASP) at Google to help ensure the continued security of Google Cloud products!* :detective: 
 
 
 <h1>Latest News</h1>
@@ -24,19 +24,19 @@ More specifically, I am interested in designing methods that increase the robust
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Dec</span><span class="news-year">2026</span></div>
-<div class="news-text">Best paper award at NeurIPS workshop “Who Verifies the Agents?” 2026!</div>
+<div class="news-text">**Best paper award** at NeurIPS workshop “Who Verifies the Agents?” 2026!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Oct</span><span class="news-year">2026</span></div>
-<div class="news-text">2 papers accepted at NeurIPS 2026 with one of them chosen as Oral (top 0.4%)!</div>
+<div class="news-text">2 papers accepted at NeurIPS 2026 with one of them chosen as **NeurIPS Oral (top 0.4%)**!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">July</span><span class="news-year">2026</span></div>
-<div class="news-text">1 paper accepted for spotlight talk at COLM Workshop on Agent Behavior (top 3%)!</div>
+<div class="news-text">1 paper accepted for **spotlight talk (top 3%)** at COLM Workshop on Agent Behavior!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2026</span></div>
-<div class="news-text">Recognized as a Gold Reviewer at ICML 2026 based on review quality (top 25%)!</div>
+<div class="news-text">Recognized as a **Gold Reviewer at ICML 2026** based on review quality (top 25%)!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2026</span></div>
@@ -48,7 +48,7 @@ More specifically, I am interested in designing methods that increase the robust
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2025</span></div>
-<div class="news-text">1 paper accepted as spotlight at ICML 2025 (top 2.6%)!</div>
+<div class="news-text">1 paper accepted as **spotlight at ICML 2025 (top 2.6%)**!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Jan</span><span class="news-year">2025</span></div>
