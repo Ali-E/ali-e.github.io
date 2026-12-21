@@ -24,19 +24,19 @@ More specifically, I am interested in designing methods that increase the robust
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Dec</span><span class="news-year">2026</span></div>
-<div class="news-text">**Best paper award** at NeurIPS workshop “Who Verifies the Agents?” 2026!</div>
+<div class="news-text"><strong>Best paper award</strong> at NeurIPS workshop “Who Verifies the Agents?” 2026!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Oct</span><span class="news-year">2026</span></div>
-<div class="news-text">2 papers accepted at NeurIPS 2026 with one of them chosen as **NeurIPS Oral (top 0.4%)**!</div>
+<div class="news-text">2 papers accepted at NeurIPS 2026 with one of them chosen as <strong>NeurIPS Oral (top 0.4%)</strong>!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">July</span><span class="news-year">2026</span></div>
-<div class="news-text">1 paper accepted for **spotlight talk (top 3%)** at COLM Workshop on Agent Behavior!</div>
+<div class="news-text">1 paper accepted for <strong>spotlight talk (top 3%)</strong> at COLM Workshop on Agent Behavior!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2026</span></div>
-<div class="news-text">Recognized as a **Gold Reviewer at ICML 2026** based on review quality (top 25%)!</div>
+<div class="news-text">Recognized as a <strong>Gold Reviewer at ICML 2026</strong> based on review quality (top 25%)!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2026</span></div>
@@ -48,7 +48,7 @@ More specifically, I am interested in designing methods that increase the robust
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">May</span><span class="news-year">2025</span></div>
-<div class="news-text">1 paper accepted as **spotlight at ICML 2025 (top 2.6%)**!</div>
+<div class="news-text">1 paper accepted as <strong>spotlight at ICML 2025 (top 2.6%)</strong>!</div>
 </div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Jan</span><span class="news-year">2025</span></div>
