@@ -19,6 +19,18 @@ More specifically, I am interested in designing methods that increase the robust
 <div class="news-scroll-container">
 <div class="news-scroll-inner">
 <div class="news-item">
+<div class="news-date"><span class="news-month">Dec</span><span class="news-year">2026</span></div>
+<div class="news-text">1 paper accepted at ICLR 2027!</div>
+</div>
+<div class="news-item">
+<div class="news-date"><span class="news-month">Dec</span><span class="news-year">2026</span></div>
+<div class="news-text">Best paper award at NeurIPS workshop “Who Verifies the Agents?” 2026!</div>
+</div>
+<div class="news-item">
+<div class="news-date"><span class="news-month">Oct</span><span class="news-year">2026</span></div>
+<div class="news-text">2 papers accepted at NeurIPS 2026 with one of them chosen as Oral (top 0.4%)!</div>
+</div>
+<div class="news-item">
 <div class="news-date"><span class="news-month">July</span><span class="news-year">2026</span></div>
 <div class="news-text">1 paper accepted for spotlight talk at COLM Workshop on Agent Behavior (top 3%)!</div>
 </div>
@@ -66,6 +78,11 @@ More specifically, I am interested in designing methods that increase the robust
 
 <div class="news-scroll-container" id="peer-review">
 <div class="news-scroll-inner">
+<div class="news-item">
+<div class="news-date"><span class="news-month">Oct</span><span class="news-year">2026</span></div>
+<div class="news-count"><span class="news-number">5</span><span class="news-label">Paper</span></div>
+<div class="news-text">ARR 2026.</div>
+</div>
 <div class="news-item">
 <div class="news-date"><span class="news-month">Jul</span><span class="news-year">2026</span></div>
 <div class="news-count"><span class="news-number">1</span><span class="news-label">Paper</span></div>
